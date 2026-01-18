@@ -20,11 +20,11 @@ This project presents an interactive dashboard that analyzes pizza sales data to
 - MySQL / SQL (Data Analysis)
 
 💡 What I learned:
-• Data cleaning & analysis
-• Dashboard design & storytelling
+• Data cleaning & analysis 
+• Dashboard design & storytelling 
 • Finding actionable business insights
 
-👩‍💻 Author
-**Sakshi Nile**  
+
 📌 Aspiring Data Analyst  
+
 🔗 LinkedIn: www.linkedin.com/in/sakshi-nile
